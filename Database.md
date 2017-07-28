@@ -15,6 +15,8 @@
 # data models
 * relational model
 * entity-relationship model
+* object-based data model
+* semistructured data model
 
 
 
