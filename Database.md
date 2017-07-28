@@ -42,3 +42,10 @@
 # query processor
 * DDL interpreter
 * DML compiler
+* query evaluation engine
+
+# keys
+* superkey
+* candidate keys
+* primary key
+* foreign key
