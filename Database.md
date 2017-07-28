@@ -1,1 +1,13 @@
-test
+# disadvantages of file-processing system
+* data redundancy and inconsistency
+* difficulty in accessing data
+* data isolation
+* integrity problems
+* atomicity problems
+* concurrent-access anomalies
+* security problems
+
+# data abstraction
+* physical level
+* logical level
+* view level
