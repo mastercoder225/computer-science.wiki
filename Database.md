@@ -11,3 +11,13 @@
 * physical level
 * logical level
 * view level
+
+# data models
+* relational model
+* entity-relationship model
+
+
+
+
+
+
