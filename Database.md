@@ -40,5 +40,5 @@
 * indices
 
 # query processor
-* ddl interpreter
-* dml compiler
+* DDL interpreter
+* DML compiler
