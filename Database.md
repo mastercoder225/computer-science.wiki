@@ -38,3 +38,7 @@
 * data files
 * data dictionary
 * indices
+
+# query processor
+* ddl interpreter
+* dml compiler
