@@ -18,8 +18,14 @@
 * object-based data model
 * semistructured data model
 
+# data manipulation language
+* retrieval
+* insertion
+* deletion
+* modification
 
-
-
-
-
+# data definition language
+* domain constraints
+* referential integrity
+* assertions
+* authorization
