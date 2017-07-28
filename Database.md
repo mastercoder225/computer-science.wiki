@@ -29,3 +29,12 @@
 * referential integrity
 * assertions
 * authorization
+
+# storage manager
+* authorization and integrity manager
+* transaction manager
+* file manager
+* buffer manager
+* data files
+* data dictionary
+* indices
